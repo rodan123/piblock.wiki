@@ -7,6 +7,8 @@ I found I had to add a 4.7K ohm resister across the phone line's tip and ring to
 I have been experimenting with IBM Bluemix and have used it to add speech to the piblock program.The RaspberryPi 3 is attached via bluetooth to a small speaker and announces callers and, if applicable, their disposition.  
 Using Node-Red it was simple to add an interface that monitors piblock calls.
 
+Here is a sample of the voice output: [blacklisted caller](https://github.com/rodan123/piblock/blob/master/jcadmin-piblock/screenshots/temp.wav)
+
 ![Node-Red](https://github.com/rodan123/piblock/blob/master/jcadmin-piblock/screenshots/noderedl.png)
 
 This wiki is rudimentary, at best. If there is any interest, I will try to expand it as time permits.
