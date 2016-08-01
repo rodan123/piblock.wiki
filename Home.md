@@ -9,6 +9,6 @@ Using Node-Red it was simple to add an interface that monitors piblock calls.
 
 ![Node-Red](https://github.com/rodan123/piblock/blob/master/jcadmin-piblock/screenshots/noderedl.png)
 
-This wiki is rudimentary, at best. If there is more interest, I will try to expand it as time permits.
+This wiki is rudimentary, at best. If there is any interest, I will try to expand it as time permits.
 
 ![iPhone](https://github.com/rodan123/piblock/blob/master/jcadmin-piblock/screenshots/piblock-iphone-1.jpg)
