@@ -2,7 +2,7 @@ Welcome to **piblock**!
 
 Piblock is a fork of the jcblock call blocking program that I have modified.
 I am running everything on a RaspberryPi 3 that is internet connected. I use the Sewell "Accelerator" USB modem.
-Interestingly, I found I had to add a 4.7K ohm resister across tip and ring into the modem to have it see the caller ID data. 
+I found I had to add a 4.7K ohm resister across the phone line's tip and ring to have the modem see the caller ID data. 
 
 I have been experimenting with IBM Bluemix and have used it to add speech to the piblock program.The RaspberryPi 3 is attached via bluetooth to a small speaker and announces callers and, if applicable, their disposition.  
 Using Node-Red it was simple to add an interface that monitors piblock calls.
